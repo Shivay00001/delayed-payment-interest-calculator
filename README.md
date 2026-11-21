@@ -1,5 +1,7 @@
 # Delayed Payment Interest Calculator
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Interest on overdue receivables: amount x rate x days / 365.
 
 ## Run
